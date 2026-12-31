@@ -24,5 +24,3 @@
 <picture>
   <img src="./assets/studio-log.svg" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
-
-<sub>Pixel Studio · self-hosted replica of <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
