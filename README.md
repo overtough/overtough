@@ -2,8 +2,6 @@
   <img src="./assets/pixel-room.svg" width="100%" alt="overtough's pixel studio — animated room with recent commits and language bookshelf" />
 </picture>
 
-<sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
-
 <a href="https://github.com/overtough">GitHub</a>
 
 <picture>
