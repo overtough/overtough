@@ -2,8 +2,6 @@
   <img src="./assets/pixel-room.svg" width="100%" alt="overtough's pixel studio — animated room with recent commits and language bookshelf" />
 </picture>
 
-<a href="https://github.com/overtough">GitHub</a>
-
 <picture>
   <img src="./assets/studio-about.svg" width="100%" alt="About overtough: Two-time hackathon champion and award-winning researcher who turns hard problems into shipped software." />
 </picture>
